@@ -1,0 +1,64 @@
+.todo-app {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.todo-container {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+}
+
+.add-todo-form {
+  margin-bottom: 20px;
+}
+
+.todo-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.todo-input:focus {
+  outline: none;
+  border-color: #999;
+}
+
+.todo-list {
+  border: 1px solid #eee;
+  border-radius: 5px;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.todo-item:last-child {
+  border-bottom: none;
+}
+
+.todo-text {
+  font-size: 16px;
+  color: #333;
+}
+
+.delete-btn {
+  padding: 8px 15px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background: #c82333;
+}
